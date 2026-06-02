@@ -1,0 +1,53 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Helvetica Neue", Helvetica, Arial, "Inter", sans-serif;
+  --font-mono: "Courier New", Courier, monospace;
+  --font-serif: "Georgia", serif;
+}
+
+body {
+  @apply bg-[#141414] text-[#E4E3E0] antialiased overflow-hidden selection:bg-[#E4E3E0] selection:text-[#141414];
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-[#141414]/20 rounded-none border-none;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-[#141414]/40;
+}
+
+@media print {
+  body {
+    background: white !important;
+    color: black !important;
+    overflow: auto !important;
+  }
+  .print\:hidden {
+    display: none !important;
+  }
+  /* Remove dark theme backgrounds for specific sections on print */
+  div.bg-[#E4E3E0] {
+    background: white !important;
+  }
+  .recharts-wrapper {
+    max-width: 100% !important;
+  }
+  /* Ensure padding and layout is optimal for A4 portrait */
+  @page {
+    size: auto;
+    margin: 10mm;
+  }
+}
+

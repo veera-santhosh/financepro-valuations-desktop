@@ -1,0 +1,8 @@
+{
+  "name": "FinancePro Valuations Desktop",
+  "description": "Professional suite of financial models including DCF, LBO, M&A, and Monte Carlo simulations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
